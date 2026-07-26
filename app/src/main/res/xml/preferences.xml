@@ -195,21 +195,21 @@
 
         <EditTextPreference
             android:key="hUSERNAME"
-            android:defaultValue="wallieminer@protonmail.com"
+            android:defaultValue=""
             android:dependency="hENABLE"
             android:singleLine="true"
             android:title="Username"/>
 
         <EditTextPreference
             android:key="hPASSWORD"
-            android:defaultValue="6mlgmE9UhB5iAa4mOyFdCaZmiWG5t39K5yOC0/H92Hk="
+            android:defaultValue=""
             android:dependency="hENABLE"
             android:singleLine="true"
             android:title="Password"/>
 
         <EditTextPreference
             android:key="hSTATIONID"
-            android:defaultValue="WallieM3"
+            android:defaultValue=""
             android:dependency="hENABLE"
             android:singleLine="true"
             android:title="Station ID"/>

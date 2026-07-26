@@ -93,11 +93,11 @@ public class Settings extends AppCompatActivity {
         if (!preferences.contains("hURL"))
             preferences.edit().putString("hURL", "https://api.mastchain.io/api/upload").commit();
         if (!preferences.contains("hUSERNAME"))
-            preferences.edit().putString("hUSERNAME", "wallieminer@protonmail.com").commit();
+            preferences.edit().putString("hUSERNAME", "").commit();
         if (!preferences.contains("hPASSWORD"))
-            preferences.edit().putString("hPASSWORD", "6mlgmE9UhB5iAa4mOyFdCaZmiWG5t39K5yOC0/H92Hk=").commit();
+            preferences.edit().putString("hPASSWORD", "").commit();
         if (!preferences.contains("hSTATIONID"))
-            preferences.edit().putString("hSTATIONID", "WallieM3").commit();
+            preferences.edit().putString("hSTATIONID", "").commit();
         if (!preferences.contains("hINTERVAL"))
             preferences.edit().putString("hINTERVAL", "5").commit();
         if (!preferences.contains("hPROTOCOL"))
@@ -168,8 +168,8 @@ public class Settings extends AppCompatActivity {
                     } else {
                         switch (k) {
                             case "hURL":        pref.setSummary("https://api.mastchain.io/api/upload"); break;
-                            case "hUSERNAME":   pref.setSummary("wallieminer@protonmail.com"); break;
-                            case "hSTATIONID":  pref.setSummary("WallieM3"); break;
+                            case "hUSERNAME":   pref.setSummary("Not set"); break;
+                            case "hSTATIONID":  pref.setSummary("Not set"); break;
                             case "hINTERVAL":   pref.setSummary("5"); break;
                         }
                     }

@@ -146,11 +146,12 @@ split on the first character to build native calls — this is a real convention
 | `h` | MastChain/HTTP output (`HttpOutputManager`: URL, username, password, station ID, interval, protocol) |
 | `g` (`gpsENABLE`) | GPS toggle (`LocationHelper`) |
 
-## Known issue to be aware of
+## History: hardcoded credentials
 
-`Settings.setDefault()` and `HttpOutputManager`'s `DEFAULT_*` constants both hardcode a **real personal
-MastChain login** (email, a password-shaped token, and station ID) as the shipped default values, applied
-automatically on first run (`setDefaultOnFirst`). This directly contradicts the repo's own `README.md`, which
-states the community builds ship with these fields blank as a deliberate "privacy fix." Don't propagate these
-defaults into new code paths, and flag it if asked to touch `Settings.java` or `HttpOutputManager.java` —
-the actual source does not match the documented/intended behavior.
+`Settings.setDefault()`, `HttpOutputManager`'s `DEFAULT_*` constants, `res/xml/preferences.xml`
+(`android:defaultValue`), and a placeholder string in `fragment_mastchain_stats.xml` used to hardcode a real
+personal MastChain login (email, a password-shaped token, and station ID), applied automatically on first
+run. This contradicted the repo's own `README.md`, which claims community builds ship with these fields
+blank. It has been fixed — all four spots now default to an empty string/placeholder — but if you see a
+real-looking email/token/station-ID default reappear in any of those files (or in a new HTTP-output-adjacent
+feature), it's a regression of this same issue, not a new one.
