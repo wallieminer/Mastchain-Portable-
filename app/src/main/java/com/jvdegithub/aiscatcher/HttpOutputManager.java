@@ -85,9 +85,9 @@ public class HttpOutputManager {
 
     /* ── Defaults ─────────────────────────────────────────────────── */
     private static final String DEFAULT_URL       = "https://api.mastchain.io/api/upload";
-    private static final String DEFAULT_USERNAME   = "wallieminer@protonmail.com";
-    private static final String DEFAULT_PASSWORD   = "6mlgmE9UhB5iAa4mOyFdCaZmiWG5t39K5yOC0/H92Hk=";
-    private static final String DEFAULT_STATIONID = "WallieM3";
+    private static final String DEFAULT_USERNAME   = "";
+    private static final String DEFAULT_PASSWORD   = "";
+    private static final String DEFAULT_STATIONID = "";
     private static final String DEFAULT_INTERVAL   = "5";
     private static final String DEFAULT_PROTOCOL   = "NMEA";
 

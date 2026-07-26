@@ -51,7 +51,7 @@
                         android:id="@+id/header_station_id"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Station WallieM3"
+                        android:text="Station —"
                         android:textSize="13sp"
                         android:textColor="#8A94A6" />
                 </LinearLayout>
